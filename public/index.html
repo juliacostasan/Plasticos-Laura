@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Área do Cliente | Plásticos Luara</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="pagina-login">
+    <main class="card" id="card">
+      <section class="panel">
+        <svg
+          viewBox="0 0 400 540"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M0 0H400V130C300 200 110 160 0 90Z"
+            fill="#fff"
+            opacity=".08"
+          />
+          <path
+            d="M0 340C120 300 250 410 400 380V540H0Z"
+            fill="#fff"
+            opacity=".1"
+          />
+          <path
+            d="M0 440C120 405 260 480 400 445V540H0Z"
+            fill="#000"
+            opacity=".2"
+          />
+        </svg>
+        <div class="logo">PLÁSTICOS LUARA</div>
+        <div class="txt a">
+          <small>Área do Cliente B2B</small>
+          <h2>BEM-VINDO DE VOLTA</h2>
+          <hr />
+          <p>
+            Acesse sua conta para consultar pedidos, boletos e fichas técnicas.
+          </p>
+        </div>
+        <div class="txt b">
+          <small>Novo Cliente</small>
+          <h2>JUNTE-SE A NÓS</h2>
+          <hr />
+          <p>Cadastre sua empresa para ter acesso aos preços e catálogos.</p>
+        </div>
+      </section>
+
+      <section class="forms">
+        <!-- LOGIN -->
+        <form id="fLogin" novalidate>
+          <h1>Acesse sua conta</h1>
+          <p class="sub">Informe seus dados para continuar.</p>
+          <label for="login">E-mail ou CNPJ</label>
+          <input
+            type="text"
+            id="login"
+            placeholder="usuario@empresa.com.br"
+            autocomplete="username"
+            required
+          />
+          <label for="senhaL">Senha</label>
+          <input
+            type="password"
+            id="senhaL"
+            placeholder="••••••••"
+            autocomplete="current-password"
+            required
+          />
+          <div class="opts">
+            <label><input type="checkbox" id="lembrar" /> Lembrar de mim</label
+            ><a href="#">Esqueceu a senha?</a>
+          </div>
+          <button type="submit">ENTRAR NO SISTEMA</button>
+          <div class="msg" id="msgL" role="status"></div>
+          <p class="troca">
+            Ainda não tem conta? <a href="#" data-go="cad">Cadastre-se →</a>
+          </p>
+          <p class="suporte">Suporte: (11) 2358-8749 | Guarulhos - SP</p>
+        </form>
+
+        <!-- CADASTRO -->
+        <form id="fCad">
+          <h1>Criar nova conta</h1>
+          <p class="sub">Preencha os dados da sua empresa.</p>
+          <label for="nome">Nome ou Razão Social</label>
+          <input
+            type="text"
+            id="nome"
+            placeholder="Nome da sua empresa"
+            maxlength="150"
+            required
+          />
+          <div class="row">
+            <div>
+              <label for="cnpj">CNPJ</label
+              ><input
+                type="text"
+                id="cnpj"
+                placeholder="00.000.000/0001-00"
+                inputmode="numeric"
+                required
+              />
+            </div>
+            <div>
+              <label for="tel">Telefone</label
+              ><input
+                type="text"
+                id="tel"
+                placeholder="(11) 90000-0000"
+                inputmode="tel"
+                required
+              />
+            </div>
+          </div>
+          <label for="email">E-mail Comercial</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="compras@empresa.com.br"
+            maxlength="150"
+            autocomplete="email"
+            required
+          />
+          <label for="senhaC">Criar Senha</label>
+          <input
+            type="password"
+            id="senhaC"
+            placeholder="Mínimo de 8 caracteres"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          />
+          <label class="termos"
+            ><input type="checkbox" required /> Concordo com os termos e
+            privacidade</label
+          >
+          <button type="submit">CADASTRAR EMPRESA</button>
+          <div class="msg" id="msgC" role="status"></div>
+          <p class="troca">
+            Já tem uma conta? <a href="#" data-go="login">Fazer login ←</a>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

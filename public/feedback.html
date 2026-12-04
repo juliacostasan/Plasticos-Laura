@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avaliação &amp; Feedback | Plásticos Luara</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-feedback" data-pagina="feedback">
+
+<header class="topo" id="topo"></header>
+
+<section class="hero">
+  <svg viewBox="0 0 1350 175" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120C300 90 600 170 900 150S1250 90 1350 70V175H0Z" fill="#000" opacity=".15"/>
+    <path d="M0 140C300 120 700 190 1000 165S1300 120 1350 110V175H0Z" fill="#000" opacity=".15"/>
+  </svg>
+  <div class="hero-conteudo">
+    <h1>Avaliação &amp; Feedback</h1>
+    <hr>
+    <p>Área do Cliente • Registre sua avaliação de qualidade e atendimento fabril.</p>
+  </div>
+  <span class="anel a1"></span><span class="anel a2"></span>
+</section>
+
+<main class="conteudo">
+
+  <!-- FORMULÁRIO -->
+  <section class="cartao">
+    <h2>Registrar Feedback do Pedido</h2>
+    <p class="sub">Sua avaliação é vinculada ao seu cadastro e alimenta nossos índices ISO 9001.</p>
+
+    <form id="fFeedback">
+      <label class="rotulo" for="cliente">Empresa / Cliente</label>
+      <input type="text" id="cliente" value="Carregando..." readonly>
+
+      <p class="rotulo" id="lblNota">Avaliação Geral da Entrega (nota de 1 a 5 estrelas)</p>
+      <div class="notas" id="notas" role="radiogroup" aria-labelledby="lblNota"></div>
+
+      <label class="rotulo" for="comentario">Comentário sobre Produto e Atendimento</label>
+      <textarea id="comentario" maxlength="500" placeholder="Conte como foi a entrega e o atendimento."></textarea>
+
+      <label class="rotulo" for="foto">Foto de Inspeção / Amostra (opcional)</label>
+      <input type="file" id="foto" accept="image/png,image/jpeg,image/webp">
+      <p class="dica">JPG, PNG ou WEBP, até 5 MB.</p>
+
+      <label class="rotulo" for="data">Data do Feedback</label>
+      <input type="text" id="data" readonly>
+
+      <button type="submit" class="btn-enviar">REGISTRAR FEEDBACK</button>
+      <div class="msg" id="msg" role="status"></div>
+      <p class="agradece">Agradecemos sua colaboração contínua para o aprimoramento de nossos produtos.</p>
+    </form>
+  </section>
+
+  <!-- RESUMO -->
+  <aside class="cartao">
+    <h2 class="titulo-barra">Média de Satisfação Fabril</h2>
+    <div class="media">
+      <strong id="media">–</strong>
+      <div>
+        <div class="estrelas" id="estrelasMedia">☆☆☆☆☆</div>
+        <small id="total">Carregando avaliações...</small>
+      </div>
+    </div>
+
+    <h3>Feedbacks Recentes:</h3>
+    <div id="recentes"></div>
+
+    <h3>Foto de Inspeção / Amostra Homologada</h3>
+    <div class="foto"><span id="foto-texto">Nenhuma foto enviada</span><img id="foto-img" alt="Foto de inspeção" hidden></div>
+  </aside>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+
+<script src="js/layout.js"></script>
+<script src="js/feedback.js"></script>
+</body>
+</html>

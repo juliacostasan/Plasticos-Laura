@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel Administrativo | Plásticos Luara</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-painel">
+
+<header class="topo">
+  <div class="marca">PLÁSTICOS LUARA <span class="selo">PAINEL ADM</span></div>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#chamados" class="ativo">Atendimento Técnico</a>
+    <a href="#sustentabilidade">Sustentabilidade</a>
+    <a href="#feedbacks">Feedbacks</a>
+  </nav>
+  <div class="usuario">
+    <span class="avatar">ADM</span>
+    <div><strong>Gestor Técnico</strong><small>● Sistema Online</small></div>
+    <button class="btn-sair" id="btnSair">Sair</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Painel de Gestão Administrativa</h1>
+  <hr>
+  <p>Controle Central de Chamados Técnicos, Indicadores de Sustentabilidade e Feedbacks de Clientes.</p>
+</section>
+
+<main class="conteudo">
+
+  <!-- INDICADORES -->
+  <section class="kpis">
+    <article class="kpi">
+      <small>CHAMADOS TÉCNICOS</small>
+      <div><strong class="c-escuro" id="kChamados">–</strong>
+        <em class="amarelo">● <span id="kAbertos">0</span> Abertos</em>
+        <em class="verde">● <span id="kConcluidos">0</span> Concluídos</em></div>
+      <p class="azul-txt">Tabela: atendimento_tecnico</p>
+    </article>
+    <article class="kpi">
+      <small>SUSTENTABILIDADE (KG)</small>
+      <div><strong class="c-verde" id="kKg">–</strong></div>
+      <p class="verde-txt">Tabela: indicadores_sustentabilidade</p>
+    </article>
+    <article class="kpi">
+      <small>MÉDIA DE FEEDBACKS</small>
+      <div><strong class="c-azul" id="kMedia">–</strong></div>
+      <p class="azul-txt">Tabela: feedback (<span id="kAval">0 avaliações</span>)</p>
+    </article>
+    <article class="kpi">
+      <small>EMPRESAS CADASTRADAS</small>
+      <div><strong id="kEmpresas">–</strong></div>
+      <p>Tabela: Cadastro (Clientes Ativos)</p>
+    </article>
+  </section>
+
+  <!-- ATENDIMENTO TÉCNICO -->
+  <section class="cartao" id="chamados">
+    <h2 class="titulo-barra">Gestão de Atendimento Técnico (Tabela: atendimento_tecnico)</h2>
+    <p class="sub">Chamados abertos pelos clientes na página de Contatos vinculados ao cadastro_id.</p>
+    <div class="tabela-rolagem">
+      <table id="tChamados">
+        <thead><tr><th>ID</th><th>Cliente (cadastro_id)</th><th>Assunto (assunto)</th><th>Descrição do Chamado (descricao)</th><th>Status</th><th>Ação</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="rodape-cartao">
+      <button class="btn azul" id="novoChamado">+ Novo Atendimento</button>
+      <small id="infoChamados"></small>
+    </div>
+  </section>
+
+  <div class="duas">
+    <!-- SUSTENTABILIDADE -->
+    <section class="cartao" id="sustentabilidade">
+      <h2 class="titulo-barra barra-verde">Indicadores Sustentabilidade</h2>
+      <p class="sub">Tabela: indicadores_sustentabilidade (Controle Fabril)</p>
+      <div class="tabela-rolagem">
+        <table id="tSust">
+          <thead><tr><th>ID / Projeto</th><th>Material Reaproveitado</th><th>Qtd (kg)</th><th>Data</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button class="btn verde" id="novaResina">+ Lançar Resina Reciclada</button>
+    </section>
+
+    <!-- FEEDBACKS -->
+    <section class="cartao" id="feedbacks">
+      <h2 class="titulo-barra">Feedbacks de Clientes</h2>
+      <p class="sub">Tabela: feedback (Avaliações de conformidade e atendimento)</p>
+      <div class="tabela-rolagem">
+        <table id="tFeed">
+          <thead><tr><th>Cliente</th><th>Nota</th><th>Comentário</th><th>Data</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <a class="btn ciano" href="/api/admin/feedbacks.csv">↓ Exportar Relatório de Feedbacks</a>
+    </section>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div>
+    <strong>PAINEL ADMINISTRATIVO • PLÁSTICOS LUARA</strong>
+    <p>Ambiente de Gestão Integrada com Banco de Dados Relacional.</p>
+    <small>Tabelas sincronizadas: Cadastro, atendimento_tecnico, indicadores_sustentabilidade, feedback.</small>
+  </div>
+  <small>Versão do Sistema: v2.4-B2B</small>
+</footer>
+
+<!-- janela para novo / editar -->
+<dialog id="dlg">
+  <form id="fDlg">
+    <h3 id="dlgTitulo"></h3>
+    <div id="dlgCampos"></div>
+    <div class="msg" id="dlgMsg" role="status"></div>
+    <div class="dlg-acoes">
+      <button type="button" class="btn cinza" id="dlgCancelar">Cancelar</button>
+      <button type="submit" class="btn azul">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="js/painel.js"></script>
+</body>
+</html>

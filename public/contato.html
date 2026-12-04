@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | Plásticos Luara</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-feedback pagina-contato" data-pagina="contato">
+
+<header class="topo" id="topo"></header>
+
+<section class="hero">
+  <svg viewBox="0 0 1350 175" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120C300 90 600 170 900 150S1250 90 1350 70V175H0Z" fill="#000" opacity=".15"/>
+    <path d="M0 140C300 120 700 190 1000 165S1300 120 1350 110V175H0Z" fill="#000" opacity=".15"/>
+  </svg>
+  <div class="hero-conteudo">
+    <h1>Contato</h1>
+    <hr>
+    <p>Fale com a nossa equipe: dúvidas, orçamentos e atendimento técnico.</p>
+  </div>
+  <span class="anel a1"></span><span class="anel a2"></span>
+</section>
+
+<main class="conteudo">
+
+  <!-- FORMULÁRIO -->
+  <section class="cartao">
+    <h2>Enviar Mensagem</h2>
+    <p class="sub">Preencha os campos abaixo para entrar em contato.</p>
+
+    <form id="fContato">
+      <label class="rotulo" for="nome">Nome / Empresa</label>
+      <input type="text" id="nome" value="Carregando..." readonly>
+
+      <div class="linha">
+        <div>
+          <label class="rotulo" for="telefone">Telefone</label>
+          <input type="text" id="telefone" readonly>
+        </div>
+        <div>
+          <label class="rotulo" for="email">E-mail</label>
+          <input type="text" id="email" readonly>
+        </div>
+      </div>
+
+      <label class="rotulo" for="assunto">Assunto</label>
+      <input type="text" id="assunto" maxlength="150" placeholder="Orçamento" required>
+
+      <label class="rotulo" for="mensagem">Mensagem</label>
+      <textarea id="mensagem" maxlength="500" placeholder="Escreva sua mensagem..." required></textarea>
+
+      <button type="submit" class="btn-enviar">ENVIAR MENSAGEM</button>
+      <div class="msg" id="msg" role="status"></div>
+    </form>
+  </section>
+
+  <!-- ATENDIMENTO -->
+  <div class="coluna">
+    <aside class="cartao">
+      <h2 class="titulo-barra">Atendimento</h2>
+      <p class="item">Telefone: <a class="forte" href="tel:+551123588749">(11) 2358-8749</a></p>
+      <p class="item">WhatsApp: <a class="zap" href="https://wa.me/5511992602230" target="_blank" rel="noopener">(11) 99260-2230</a></p>
+      <p class="item">E-mail: <a href="mailto:vendas@plasticoluara.com">vendas@plasticoluara.com</a></p>
+      <p class="endereco">Rua Rosa, 17 - Recreio São Jorge<br>Guarulhos - SP</p>
+    </aside>
+    <div class="mapa">
+      <iframe title="Mapa: Rua Rosa, 17 - Recreio São Jorge, Guarulhos - SP"
+        src="https://www.google.com/maps?q=Rua+Rosa,+17,+Recreio+S%C3%A3o+Jorge,+Guarulhos+-+SP&amp;output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+
+<script src="js/layout.js"></script>
+<script src="js/contato.js"></script>
+</body>
+</html>
